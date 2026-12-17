@@ -1,0 +1,527 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>101 Okey Online</title><style>
+:root{--bg:#0f5c7c;--bd:#0d2b45;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a4057;--bd:#081c30}}
+:root[data-theme="dark"]{--bg:#0a4057;--bd:#081c30}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font:15px system-ui,sans-serif;padding:6px}
+button{font:inherit;font-weight:700;padding:8px 12px;border:0;border-radius:8px;background:#1b3f66;color:#fff;margin:2px;cursor:pointer}button:active{background:#2c6bb0}
+.t{display:inline-flex;align-items:center;justify-content:center;width:clamp(22px,4.4vw,38px);height:clamp(30px,6vw,52px);background:#f4f1e8;border-radius:4px;font:700 clamp(13px,2.6vw,22px) system-ui;margin:1px;box-shadow:0 2px 0 #aaa;flex:none}
+.j{outline:2px solid #e5b400}.f{color:#2a9d3a}
+.nm{text-align:center;padding:4px;border-radius:6px;background:#0007}.on{background:#2e8b3d}
+.pn{flex:1;display:grid;grid-template-columns:repeat(13,1fr);gap:1px;background-color:var(--bd);padding:2px;border-radius:5px}
+.cl{aspect-ratio:3/4;background:#ffffff0d;display:block}
+.cl .t{width:100%;height:100%;margin:0;font-size:clamp(7px,2.3vw,15px);border-radius:2px;box-shadow:none}
+.s{height:100%;min-height:0;background:#0002;border-radius:4px;display:flex;align-items:center;justify-content:center;touch-action:none}.s .t{width:94%;height:94%;margin:0}.sel{outline:3px solid #fff}
+#ms{min-height:22px;color:#ffe08a;font-weight:700}
+#su{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:25}.bx{background:var(--bd);padding:18px;border-radius:12px;max-width:420px;width:94%;max-height:95vh;overflow:auto}.bx input{width:100%;margin:4px 0 8px;padding:8px;border-radius:6px;border:0;font:inherit}
+.seat-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.seat-btn{background:#153659;border:1px solid #fff3;padding:8px;border-radius:8px;text-align:left;font-size:12px}
+.seat-btn.me{border-color:#7be28a;background:#1c5f28}
+#nx{display:none;position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);width:auto;padding:14px 28px;z-index:15;background:#2e8b3d}
+html,body{height:100%}
+body{display:grid;height:100dvh;gap:3px;padding:3px;overflow:hidden;font-size:12px}
+#g,#bd,#in{display:contents}
+#pa,#pb{grid-template-rows:repeat(13,minmax(0,1fr));gap:0;padding:1px;min-height:0}
+.cl{aspect-ratio:auto;border:1px solid #ffffff14;min-width:0;min-height:0}
+#in>div{display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:11px;min-height:0}
+.nm{background:#10202c;border-radius:6px;border:2px solid #0006;display:flex;flex-direction:column;align-items:center;gap:3px;padding:1px 6px}
+.nm.on{background:linear-gradient(#2e8b3d,#1c5f28);border-color:#7be28a}
+.av{display:inline-block;width:22px;height:22px;border-radius:5px;background:#5b7fa3;line-height:22px}
+.nn{writing-mode:vertical-rl;max-height:96px;overflow:hidden}
+#tp .nm{flex-direction:row;align-items:center;gap:5px}#tp .nn,#n0 .nn{writing-mode:horizontal-tb}
+.el{display:block;background:#0b2a45;border-radius:5px;padding:1px 8px;margin-bottom:6px;font-size:12px}
+.ds{display:block;width:33px;height:41px;background:#0b2a4555;border:1px solid #ffffff22;border-radius:4px}
+.t{border:1px solid #0000002e}
+.sk{position:relative}.sk::after{display:none}
+.sk u{position:absolute;bottom:3px;left:50%;transform:translateX(-50%);min-width:18px;height:18px;padding:0 3px;border-radius:9px;background:#bdbdbd;color:#222;font:700 10px/18px system-ui;text-align:center;text-decoration:none}
+.cl{display:flex;padding:0;border:0}.cl .t{flex:1;width:100%;height:100%;margin:0;border-radius:2px;border:0;box-shadow:inset 0 0 0 1px #00000026}
+#tbo{display:none;position:fixed;inset:6px;z-index:25;background:var(--bd);padding:10px;overflow:auto;border-radius:10px;font-size:13px}
+#tbo table{border-collapse:collapse;width:100%}#tbo td,#tbo th{border-bottom:1px solid #fff3;padding:3px 6px;text-align:left;vertical-align:top}
+.bk{background:#f4f1e8}
+[data-dr]{display:inline-block;touch-action:none}
+.dim{opacity:.42;filter:saturate(.3)}
+#pa{margin-right:-2px;border-radius:5px 0 0 5px;border-right:1px solid #fffd}#pb{border-radius:0 5px 5px 0}
+#pa,#pb{background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:calc(100%/13) calc(100%/13)}
+#cf{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(10,minmax(0,1fr));gap:0;padding:1px;background-color:var(--bd);border-radius:5px;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:calc(100%/6) calc(100%/10)}
+#cf .cl .t{font-size:clamp(10px,calc(var(--H)/10*.58),22px)}
+.cl .t.d2{font-size:clamp(8px,calc(var(--H)/13*.5),15px);letter-spacing:-1px}
+#cf .cl .t.d2{font-size:clamp(8px,calc(var(--H)/10*.46),17px);letter-spacing:-1px}
+body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='white' stroke-opacity='.07' stroke-width='2'%3E%3Cpath d='M10 60c0-27 23-50 50-50s50 23 50 50-23 50-50 50'/%3E%3Cpath d='M32 60c0-15 13-28 28-28s28 13 28 28-13 28-28 28'/%3E%3Ccircle cx='60' cy='60' r='7'/%3E%3Cpath d='M0 0c22 10 22 32 0 42M120 0c-22 10-22 32 0 42M0 120c22-10 22-32 0-42M120 120c-22-10-22-32 0-42'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(circle at 50% 35%,#13779a,#0a4a66 75%);background-size:120px 120px,auto}
+
+:root{
+  --RKH: clamp(92px, 26.5vh, 148px);
+  --H0: min(calc(100dvh - var(--RKH) - 42px), calc((100vw - 344px)/2.12));
+  --H: var(--H0);
+  --TW: clamp(28px, calc(var(--RKH)*0.33), 46px);
+  --TH: clamp(38px, calc(var(--RKH)*0.44), 62px);
+}
+body, body.mt{
+  grid-template-columns: minmax(84px,1fr) 44px calc(var(--H0)*.83) calc(var(--H0)*.83) 54px calc(var(--H0)*.47) 44px minmax(84px,1fr);
+  grid-template-rows: 0 28px var(--H0) 0 1fr;
+}
+#sc{grid-area:3/1;align-self:start;justify-self:start;z-index:5;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+#sc button{padding:3px 8px;font-size:11px;border-radius:6px;background:#10202c;border:1px solid #fff3}
+#tp{grid-area:2/3/3/5;justify-self:center;align-self:center;overflow:hidden}
+#pa{grid-area:3/3}#pb{grid-area:3/4}#cf{grid-area:3/6}
+#in>div:nth-child(1){grid-area:3/2;transform:translateX(-2px);z-index:7}
+#in>div:nth-child(4){grid-area:3/7;transform:translateX(2px);z-index:7}
+#in>div:nth-child(2),#in>div:nth-child(3){grid-area:3/5}
+#in>div:nth-child(2){align-self:center}#in>div:nth-child(3){align-self:end}
+#pa,#pb,#cf{position:relative;z-index:5;align-self:stretch;transition:margin .2s ease,height .2s ease}
+body.mt #tp{visibility:hidden}
+body.mt #pa,body.mt #pb,body.mt #cf{margin-top:-26px;height:calc(100dvh - var(--RKH) - 10px)}
+#cf{margin-left:-2px;margin-right:-2px}
+#in>div:nth-child(2) .t,#in>div:nth-child(2) .ds,#in>div:nth-child(3) .t,#in>div:nth-child(3) .ds{width:var(--TW)!important;height:var(--TH)!important;font-size:clamp(15px,calc(var(--RKH)*0.27),30px)!important;font-weight:800!important;padding-bottom:clamp(10px,calc(var(--RKH)*0.11),16px)!important;border-radius:4px!important}
+#in>div:nth-child(3) .t.sk u{bottom:clamp(3px,calc(var(--RKH)*0.035),6px)!important;min-width:clamp(14px,calc(var(--RKH)*0.14),20px)!important;height:clamp(14px,calc(var(--RKH)*0.14),20px)!important;line-height:clamp(14px,calc(var(--RKH)*0.14),20px)!important}
+#ms{position:fixed;top:4px;right:8px;left:auto;z-index:16;background:#000b;padding:3px 12px;border-radius:10px;text-align:right;max-width:45vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ms:empty{display:none}
+#in>div:nth-child(1),#in>div:nth-child(4){overflow:visible!important;z-index:4!important}
+#in>div:nth-child(1) .nm,#in>div:nth-child(4) .nm{position:relative!important;width:34px!important;z-index:1}
+#in>div:nth-child(1) .nm{transform:translateX(-24px)!important}
+#in>div:nth-child(4) .nm{transform:translateX(24px)!important}
+#rk{grid-area:5/3/6/7;display:grid;grid-template-columns:repeat(16,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));width:calc(100% + 12px)!important;height:var(--RKH)!important;justify-self:center;align-self:end;margin-bottom:2px;z-index:6;gap:0!important;row-gap:5px!important;padding:4px 12px 6px!important;border:0!important;border-top:2px solid #f3e4c3!important;border-bottom:4px solid #7c4310!important;border-radius:4px!important;box-shadow:inset 0 2px 3px rgba(0,0,0,0.45),0 3px 0 #4d2606,0 7px 14px rgba(0,0,0,0.6)!important;background:linear-gradient(90deg,#6e7378 0px,#aeb4ba 3px,#8c9298 8px,#494d52 10px,#2b1605 11px,transparent 12px),linear-gradient(270deg,#6e7378 0px,#aeb4ba 3px,#8c9298 8px,#494d52 10px,#2b1605 11px,transparent 12px),linear-gradient(180deg,#7c410d 0%,#b5671d 8%,#d9872b 35%,#e59a38 46%,#5e2d07 48%,#f6c465 50%,#c97622 53%,#84460f 58%,#bd6e20 72%,#df8e30 93%,#6b3509 100%),repeating-linear-gradient(90deg,transparent 0px,rgba(0,0,0,0.04) 3px,transparent 6px,rgba(255,230,180,0.05) 10px,transparent 14px)!important}
+#n0{grid-area:5/2;justify-self:end;align-self:end;margin-bottom:2px;margin-right:7px!important;height:var(--RKH)!important;width:34px!important;padding:6px 2px!important;border-radius:6px!important;z-index:9;box-shadow:0 4px 10px #0006;writing-mode:vertical-rl;font-size:11px;overflow:hidden}
+#n0::before{content:"\1F464";display:block;writing-mode:horizontal-tb;width:24px;height:24px;line-height:24px;text-align:center;background:#5b7fa3;border-radius:5px;flex:none}
+#bt{display:contents}
+#bt button{width:min(70px,100%)!important;height:28px;max-height:28px;display:flex;flex-direction:row;gap:4px;align-items:center;justify-content:center;background:linear-gradient(#2a4f86,#17305a);border:2px solid #0b1a33;border-radius:10px;font-size:9.5px!important;line-height:1.05;padding:1px 3px;margin:0}
+#bt button::before{display:inline-block;background:#f4f1e8;color:#c0392b;border-radius:3px;padding:0 3px;font-size:9px;margin:0}
+#bt button:nth-child(1){grid-area:5/1;justify-self:end;align-self:end;margin-bottom:32px}#bt button:nth-child(1)::before{content:"1 2 3"}
+#bt button:nth-child(2){grid-area:5/1;justify-self:end;align-self:end}#bt button:nth-child(2)::before{content:"5 5"}
+#bt button:nth-child(3){grid-area:5/1;justify-self:end;align-self:start;height:24px;max-height:24px;background:linear-gradient(#7a2e2e,#4a1b1b);border-color:#2a0d0d}#bt button:nth-child(3)::before{content:"\21BA"}
+#bt button:nth-child(4){grid-area:5/8;justify-self:start;align-self:start}#bt button:nth-child(4)::before{content:"★"}
+#bt button:nth-child(5){grid-area:5/8;justify-self:start;align-self:end}#bt button:nth-child(5)::before{content:"↩"}
+.s{padding:0!important;margin:0!important;background:transparent!important;border-radius:0!important;aspect-ratio:auto!important}
+.s .t{width:100%!important;height:100%!important;margin:0!important;border-radius:4px!important;border:0!important;padding-bottom:clamp(10px,calc(var(--RKH)*0.11),16px)!important;font-size:clamp(15px,calc(var(--RKH)*0.27),30px)!important;font-weight:800!important;letter-spacing:-0.5px;background:linear-gradient(180deg,#ffffff 0%,#faf7ef 14%,#f2ede0 82%,#dfd8c3 94%,#c8bfa6 100%)!important;box-shadow:0 -3px 5px rgba(0,0,0,0.48),inset 0 4px 5px rgba(0,0,0,0.15),inset 1px 0 0 #ffffff,inset -1px 0 0 #cbc2aa,inset 0 -3px 0 #bdb398,0 2px 3px rgba(0,0,0,0.5)!important}
+.s .t::after,#in .t::after,#tp .t::after{content:"";position:absolute;left:50%;width:clamp(8px,calc(var(--RKH)*0.09),13px);height:clamp(8px,calc(var(--RKH)*0.09),13px);margin-left:calc(clamp(8px,calc(var(--RKH)*0.09),13px)/-2);bottom:clamp(3px,calc(var(--RKH)*0.035),6px);border-radius:50%;background:radial-gradient(circle at 60% 65%,#f7f3e8 0%,#dcd5c0 75%,#bfb69e 100%);box-shadow:inset 0 1px 2px rgba(0,0,0,0.22),0 1px 0 #ffffff}
+.s .t,#in .t,#tp .t{position:relative;padding-bottom:7px}
+.cl .t{font-size:clamp(10px,calc(var(--H)/13*.68),20px);background:linear-gradient(180deg,#fcfaf3 0%,#f0ead8 86%,#dfd7c0 100%)!important}
+.chb{display:block;margin:0 auto 4px;padding:2px 8px;font-size:13px;border-radius:8px;background:#0b2a45;border:1px solid #fff3;color:#fff}
+.chb.un{background:#e07b0f;border-color:#ffd9a0;animation:chp 1s infinite}@keyframes chp{50%{filter:brightness(1.35)}}
+#chat{position:fixed;left:50%;bottom:8px;transform:translateX(-50%);width:min(420px,92vw);max-height:60vh;display:none;flex-direction:column;background:#0b2a45f2;border:1px solid #fff4;border-radius:10px;z-index:40;padding:6px;color:#fff}
+#chl{overflow:auto;min-height:60px;max-height:34vh;font-size:13px;padding:4px}#chl div{padding:1px 0}
+</style></head><body>
+
+<div id="tbo" onclick="this.style.display='none'"></div>
+
+<div id="su"><div class="bx">
+  <h2 style="margin-top:0">101 Okey — Online (Arkadaşlar)</h2>
+  <label>Sunucu Adresi (Render URL)</label>
+  <input id="srvUrl" placeholder="https://one01-esli-okey.onrender.com">
+  <label>Oda Kodu</label>
+  <div style="display:flex;gap:4px">
+    <input id="rc" maxlength="8" style="text-transform:uppercase;margin:0">
+    <button onclick="copyInvite()" style="margin:0;white-space:nowrap">Link Kopyala</button>
+  </div>
+  <label style="display:block;margin-top:8px">Adın</label>
+  <input id="myName" placeholder="Adını yaz" maxlength="16">
+  <button id="connBtn" onclick="connectServer()" style="width:100%;background:#2e8b3d">Odaya Bağlan</button>
+
+  <div id="lobbyArea" style="display:none;margin-top:10px;border-top:1px solid #fff2;padding-top:8px">
+    <div style="font-size:12px;color:#ffe08a;margin-bottom:4px">Koltuklar (0 ve 2 Eş | 1 ve 3 Eş):</div>
+    <div class="seat-grid" id="seatGrid"></div>
+    <label style="display:block;margin-top:6px">El Sayısı</label>
+    <input id="el" type="number" value="3" min="1" max="11">
+    <button onclick="startGame()" style="width:100%;background:#e07b0f">Oyunu Başlat (Boşlara Bot Oturur)</button>
+  </div>
+</div></div>
+
+<div id="sc"></div>
+<div id="g">
+  <div id="tp"></div>
+  <div id="bd"><div class="pn" id="pa"></div><div class="pn" id="pb"></div><div id="cf"></div></div>
+  <div id="in"></div>
+</div>
+<div id="n0" class="nm"></div>
+<div id="ms"></div>
+<div id="bt">
+  <button onclick="ap2()">Per aç</button>
+  <button onclick="ac()">Çift aç</button>
+  <button onclick="gt()">Geri topla</button>
+  <button onclick="an()">Gösterge bende</button>
+  <button onclick="bk()">Taşı geri bırak</button>
+</div>
+<div id="rk"></div>
+<button id="nx" onclick="nh()"></button>
+
+<script>
+const CL = ['#e07b0f', '#1c7ed6', '#222', '#c0392b'];
+const $ = id => document.getElementById(id);
+
+const qs = new URLSearchParams(location.search);
+$('srvUrl').value = qs.get('srv') || localStorage.getItem('okey_srv') || 'https://one01-esli-okey.onrender.com';
+$('rc').value = (qs.get('room') || Math.random().toString(36).slice(2, 6)).toUpperCase();
+$('myName').value = localStorage.getItem('okey_name') || '';
+
+let ws = null;
+let mySeat = -1;
+let myName = '';
+let V = null;
+let R = Array(32).fill(null);
+let sel = null;
+let turnActs = 0; // Bu turda yapılan açılış/indirme sayısı
+
+const fromRel = rel => (mySeat + rel) % 4;
+const say = m => { $('ms').textContent = m; };
+const mine = () => V && V.turn === mySeat && V.drew && !V.over;
+
+function toWsUrl(raw) {
+  let u = raw.trim();
+  if (!u) return '';
+  if (u.startsWith('https://')) u = 'wss://' + u.slice(8);
+  else if (u.startsWith('http://')) u = 'ws://' + u.slice(7);
+  else if (!u.startsWith('wss://') && !u.startsWith('ws://')) u = 'wss://' + u;
+  return u.replace(/\/+$/, '');
+}
+
+function copyInvite() {
+  const srv = $('srvUrl').value.trim();
+  const room = $('rc').value.trim().toUpperCase();
+  const u = new URL(location.href);
+  u.searchParams.set('room', room);
+  if (srv) u.searchParams.set('srv', srv);
+  history.replaceState(null, '', u.toString());
+  navigator.clipboard?.writeText(u.toString()).catch(() => {});
+  alert('Davet linki kopyalandı:\n' + u.toString());
+}
+
+function sendNet(obj) {
+  if (ws && ws.readyState === 1) ws.send(JSON.stringify(obj));
+}
+
+function connectServer() {
+  const baseWs = toWsUrl($('srvUrl').value);
+  const room = $('rc').value.trim().toUpperCase();
+  myName = ($('myName').value.trim() || 'Oyuncu').slice(0, 16);
+  if (!baseWs) return alert('Önce sunucu adresini yapıştır.');
+  if (!room) return alert('Oda kodu gir.');
+
+  localStorage.setItem('okey_srv', $('srvUrl').value.trim());
+  localStorage.setItem('okey_name', myName);
+
+  if (ws) ws.close();
+  ws = new WebSocket(`${baseWs}/?room=${encodeURIComponent(room)}`);
+  $('connBtn').textContent = 'Bağlanıyor...';
+
+  ws.onopen = () => {
+    $('connBtn').textContent = 'Bağlandı (' + room + ')';
+    $('lobbyArea').style.display = 'block';
+    sendNet({ type: 'join', name: myName });
+  };
+
+  ws.onmessage = ev => {
+    const pkt = JSON.parse(ev.data);
+    if (pkt.type === 'err') return alert(pkt.msg);
+    if (pkt.type === 'lobby') {
+      mySeat = pkt.yourSeat;
+      renderLobby(pkt.seats);
+    } else if (pkt.type === 'state') {
+      mySeat = pkt.view.mySeat;
+      applyView(pkt.view);
+    } else if (pkt.type === 'chat') {
+      chRecv(pkt.msg);
+    }
+  };
+
+  ws.onclose = () => {
+    $('connBtn').textContent = 'Yeniden Bağlan';
+    say('Sunucu bağlantısı kapandı.');
+  };
+}
+
+function renderLobby(seats) {
+  const labels = ['1. Koltuk (A)', '2. Koltuk (B)', '3. Koltuk (A Eş)', '4. Koltuk (B Eş)'];
+  $('seatGrid').innerHTML = seats.map((s, i) => {
+    const isMe = i === mySeat;
+    const occ = s && !s.isBot;
+    return `<button class="seat-btn ${isMe ? 'me' : ''}" onclick="sendNet({type:'take_seat',target:${i}})" ${occ && !isMe ? 'disabled' : ''}>
+      <b>${labels[i]}</b><br>${occ ? (isMe ? '✔ ' + s.name + ' (Sen)' : s.name) : 'Boş (Tıkla Otur)'}
+    </button>`;
+  }).join('');
+}
+
+function startGame() {
+  fs();
+  sendNet({ type: 'start_game', N: +$('el').value || 3 });
+}
+
+function applyView(view) {
+  $('su').style.display = 'none';
+  const prevTurn = V ? V.turn : -1;
+  const isNewHand = !V || V.hand !== view.hand;
+  V = view;
+  mySeat = view.mySeat;
+  if (isNewHand || prevTurn !== V.turn) turnActs = 0;
+
+  const ids = new Set(V.myHand.map(t => t.id));
+  if (isNewHand) {
+    R = Array(32).fill(null);
+    V.myHand.forEach((t, i) => { R[i < 11 ? i : i + 5] = t; });
+    sel = null;
+  } else {
+    for (let i = 0; i < 32; i++) if (R[i] && !ids.has(R[i].id)) R[i] = null;
+    const localIds = new Set(R.filter(Boolean).map(t => t.id));
+    for (const t of V.myHand) if (!localIds.has(t.id)) {
+      const e = R.indexOf(null);
+      if (e >= 0) R[e] = t;
+    }
+  }
+
+  if (V.msg) say(V.msg);
+  const nx = $('nx');
+  if (V.over) {
+    nx.style.display = 'block';
+    nx.textContent = V.hand >= V.N ? 'Oyun bitti, sonucu gör' : 'Sonraki el';
+  } else nx.style.display = 'none';
+  render();
+}
+
+const isJ = t => V && !t.f && t.c == V.o.c && t.n == V.o.n;
+const eff = t => (t.f ? V.o : t);
+const T = t => t.f ? '<b class="t f">☘</b>' : '<b class="t' + (isJ(t) ? ' j' : '') + (t.n > 9 ? ' d2' : '') + '" style="color:' + CL[t.c] + '">' + t.n + '</b>';
+const isGs = t => V && V.ann === mySeat && (!V.op[mySeat] || (V.op[mySeat] == 'cift' && !V.op0)) && !t.f && t.c == V.g.c && t.n == V.g.n;
+const pr = (a, b) => isJ(a) || isJ(b) || isGs(a) || isGs(b) || (eff(a).c == eff(b).c && eff(a).n == eff(b).n);
+
+function groups() {
+  let o = [];
+  for (let r = 0; r < 2; r++) {
+    let g = [];
+    for (let i = 0; i < 16; i++) {
+      let t = R[r * 16 + i];
+      if (t) g.push(t); else { if (g.length) o.push(g); g = []; }
+    }
+    if (g.length) o.push(g);
+  }
+  return o;
+}
+
+function grp(a) {
+  let L = a.length; if (L < 3 || L > 13) return 0;
+  let r = a.filter(t => !isJ(t)).map(eff); if (!r.length) return 0;
+  if (L <= 4 && r.every(t => t.n == r[0].n) && new Set(r.map(t => t.c)).size == r.length)
+    return { s: r[0].n * L, c: Math.min(r[0].n, 14 - L) - 1 };
+  if (r.every(t => t.c == r[0].c) && new Set(r.map(t => t.n)).size == r.length) {
+    let ns = r.map(t => t.n), mn = Math.min(...ns), mx = Math.max(...ns);
+    if (mx - mn + 1 <= L) {
+      let lj = 0; for (let t of a) { if (isJ(t)) lj++; else break; }
+      let ex = L - (mx - mn + 1), lo = Math.max(1, mx - L + 1), hi = Math.min(mn, 14 - L);
+      let s = Math.max(lo, Math.min(hi, mn - Math.min(lj, ex)));
+      return { s: L * s + L * (L - 1) / 2, c: s - 1, run: 1 };
+    }
+  }
+  return 0;
+}
+
+function act(name, payload = {}) { sendNet({ type: 'action', act: name, payload }); }
+function dr(fromSide) { if (V && V.turn === mySeat && !V.drew && !V.over) act('draw', { fromSide: !!fromSide }); }
+function drTo(fromSide) { dr(fromSide); }
+function bk() { if (V && V.turn === mySeat) act('undo_draw'); }
+function an() { if (V && V.turn === mySeat && !V.fd && !V.over) act('announce_gosterge'); }
+
+function ap2() {
+  if (!mine()) return say('Sıra sende değil veya taş çekmedin');
+  if (V.op[mySeat] == 'cift') return say('Çift açtın, per açamazsın');
+  let gs = groups().filter(grp);
+  if (!gs.length) return say('Istakada geçerli per bulunamadı (en az 3 taş yan yana diz)');
+  let totalPts = gs.reduce((sum, g) => sum + (grp(g).s || 0), 0);
+  if (!V.op[mySeat] && totalPts < 101) return say('İlk per açışı için en az 101 puan gerekir (şu an: ' + totalPts + ')');
+  turnActs++;
+  act('open_per', { groups: gs.map(g => g.map(t => t.id)) });
+}
+
+function ac() {
+  if (!mine()) return say('Sıra sende değil veya taş çekmedin');
+  let ps = [];
+  groups().forEach(g => { if (g.length == 2 && pr(g[0], g[1])) ps.push([g[0].id, g[1].id]); });
+  if (!ps.length) return say('Istakada açılacak çift bulunamadı');
+  if (!V.op[mySeat] && ps.length < 5) return say('İlk çift açışı için en az 5 çift gerekir (şu an: ' + ps.length + ')');
+  turnActs++;
+  act('open_cift', { pairs: ps });
+}
+
+function pk(pIdx, q) {
+  if (!mine() || !V.op[mySeat] || sel == null || !R[sel]) return;
+  turnActs++;
+  act('add_meld', { pIdx, q, tileId: R[sel].id });
+  sel = null;
+}
+
+function tk(pIdx, q, i) {
+  if (!mine() || !R[i] || isJ(R[i])) return 0;
+  let P = V.pers[pIdx];
+  if (!P || !isJ(P.t[q])) return 0;
+  turnActs++;
+  act('take_joker_meld', { pIdx, q, tileId: R[i].id });
+  return 1;
+}
+
+function tkc(nd, i) {
+  if (!mine() || !R[i]) return;
+  turnActs++;
+  act('take_joker_cift', { ci: +nd.dataset.ci, q: +nd.dataset.q, tileId: R[i].id });
+}
+
+function at() {
+  if (!mine()) return;
+  if (sel == null || !R[sel]) return say('Önce atacağın taşı seç');
+  act('discard', { tileId: R[sel].id });
+  sel = null;
+}
+
+function nh() {
+  if (!V) return;
+  if (V.hand >= V.N) {
+    let a = tot(0), b = tot(1);
+    say(a == b ? 'Berabere' : 'Kazanan: ' + (a < b ? V.names[0] + ' ve ' + V.names[2] : V.names[1] + ' ve ' + V.names[3]) + ' (' + Math.min(a, b) + ' puan)');
+    return;
+  }
+  sendNet({ type: 'next_hand' });
+}
+
+function gt() {
+  if (!mine() || turnActs <= 0) return say('Geri toplanacak taş yok');
+  say('Açılan taşlar masaya işlendi; sıranı geri almak için taş atabilirsin');
+}
+
+const tot = tm => V.log.filter(l => l.tm == tm).reduce((a, l) => a + l.v, 0);
+const dt = seat => V.dc[seat].length ? T(V.dc[seat][V.dc[seat].length - 1]) : '<i class="ds"></i>';
+const nb = seat => '<div class="nm' + (V.turn == seat ? ' on' : '') + '"><span class="av">👤</span><span class="nn">' + V.names[seat] + ' (' + V.handCounts[seat] + ')</span></div>';
+
+function render() {
+  if (!V) return;
+  const sMe = mySeat, sRight = fromRel(1), sTop = fromRel(2), sLeft = fromRel(3);
+  $('n0').className = 'nm' + (V.turn == sMe ? ' on' : '');
+  $('n0').textContent = V.names[sMe] + (V.ann === sMe ? ' ★ Gösterge' : '');
+  if (sel != null && !R[sel]) sel = null;
+
+  let A = [Array(169).fill(0), Array(169).fill(0)];
+  V.pers.forEach((p, i) => p.t.forEach((t, k) => A[p.tm][p.r * 13 + p.c + k] = [t, i, k]));
+  ['pa', 'pb'].forEach((id, m) => $(id).innerHTML = A[m].map(o => o ? '<i class="cl" data-p="' + o[1] + '" data-q="' + o[2] + '">' + T(o[0]) + '</i>' : '<i class="cl"></i>').join(''));
+
+  let CF = Array(60).fill(0);
+  V.cf.forEach((c, i) => { let s = Math.floor(i / 10), r = i % 10; if (s < 3) { CF[r * 6 + s * 2] = [c[0], i, 0]; CF[r * 6 + s * 2 + 1] = [c[1], i, 1]; } });
+  $('cf').innerHTML = CF.map(o => o ? '<i class="cl" data-ci="' + o[1] + '" data-q="' + o[2] + '">' + T(o[0]) + '</i>' : '<i class="cl"></i>').join('');
+
+  $('tp').innerHTML = nb(sTop);
+  $('in').innerHTML =
+    '<div>' + dt(sTop) + nb(sLeft) + '<span data-dr="1" onclick="dr(1)">' + dt(sLeft) + '</span></div>' +
+    '<div><button class="chb' + (CH.un ? ' un' : '') + '" onclick="chOpen()">💬</button><b class="el">' + V.hand + '/' + V.N + '</b>Gösterge<br>' + T(V.g) + '</div>' +
+    '<div>Yığın<br><span data-dr="0" onclick="dr(0)"><b class="t sk"><u>' + V.stockCount + '</u></b></span></div>' +
+    '<div>' + dt(sRight) + nb(sRight) + '<div id="dz">' + dt(sMe) + '</div></div>';
+
+  $('sc').innerHTML = '<b>El ' + V.hand + '/' + V.N + '</b> <button onclick="pt2()">Puan</button><button onclick="fs()" title="Tam ekran">⛶</button>';
+  const gtBtn = $('bt').children[2];
+  if (gtBtn) gtBtn.classList.toggle('dim', !(mine() && turnActs > 0));
+  document.body.classList.toggle('mt', V.turn === sMe && !V.over);
+  $('rk').innerHTML = R.map((t, i) => '<i class="s' + (sel == i ? ' sel' : '') + '" data-i="' + i + '">' + (t ? (t.fl && isJ(t) ? '<b class="t bk"></b>' : T(t)) : '') + '</i>').join('');
+}
+
+function sl(i) { if (sel != null && !R[i]) { R[i] = R[sel]; R[sel] = null; sel = null; } else if (R[i]) sel = sel == i ? null : i; render(); }
+function ins(i, j) {
+  let t = R[i]; R[i] = null;
+  if (!R[j]) { R[j] = t; return; }
+  let a = (j >> 4) * 16, b = a + 15, k = j;
+  while (k <= b && R[k]) k++;
+  if (k <= b) { for (; k > j; k--) R[k] = R[k - 1]; R[j] = t; return; }
+  k = j; while (k >= a && R[k]) k--;
+  if (k >= a) { for (; k < j; k++) R[k] = R[k + 1]; R[j] = t; return; }
+  R[i] = t;
+}
+function put(t, j) {
+  let a = (j >> 4) * 16, b = a + 15;
+  if (!R[j]) { R[j] = t; return 1; }
+  let k = j; while (k <= b && R[k]) k++;
+  if (k <= b) { for (; k > j; k--) R[k] = R[k - 1]; R[j] = t; return 1; }
+  k = j; while (k >= a && R[k]) k--;
+  if (k >= a) { for (; k < j; k++) R[k] = R[k + 1]; R[j] = t; return 1; }
+  return 0;
+}
+function grpAt(i) {
+  let t = R[i]; if (!t) return null;
+  if (R[i + 1] && (i + 1) % 16) return null;
+  let a = (i >> 4) * 16, k = i, ix = [];
+  while (k >= a && R[k]) { ix.unshift(k); k--; }
+  if (ix.length < 2) return null;
+  let ts = ix.map(x => R[x]);
+  return ((ts.length == 2 && pr(ts[0], ts[1])) || grp(ts)) ? ix : null;
+}
+function mvGrp(ix, j) {
+  let L = ix.length, ts = ix.map(k => R[k]), snap = R.slice(), a = (j >> 4) * 16, st = Math.max(a, Math.min(j - L + 1, a + 16 - L));
+  ix.forEach(k => R[k] = null);
+  let ok = 1; for (let k = 0; k < L; k++) if (!put(ts[k], st + k)) { ok = 0; break; }
+  if (!ok) snap.forEach((v, k) => R[k] = v);
+  sel = null; render();
+}
+
+let dg = null, LT = { i: -1, t: 0 };
+document.addEventListener('pointerdown', e => {
+  if (!V) return;
+  let w = e.target.closest('[data-dr]');
+  if (w && V.turn === mySeat && !V.drew && !V.over) { dg = { dr: +w.dataset.dr, x: e.clientX, y: e.clientY, g: null }; e.preventDefault(); return; }
+  let s = e.target.closest('.s[data-i]');
+  if (!s || !R[+s.dataset.i]) return;
+  dg = { i: +s.dataset.i, x: e.clientX, y: e.clientY, g: null, gp: grpAt(+s.dataset.i) };
+  e.preventDefault();
+});
+document.addEventListener('pointermove', e => {
+  if (!dg) return;
+  if (!dg.g && Math.hypot(e.clientX - dg.x, e.clientY - dg.y) > 6) {
+    dg.g = document.createElement('div');
+    dg.g.innerHTML = dg.dr == null ? (dg.gp ? '<div style="display:flex">' + dg.gp.map(k => T(R[k])).join('') + '</div>' : T(R[dg.i])) : '<b class="t bk"></b>';
+    dg.g.style.cssText = 'position:fixed;z-index:20;pointer-events:none;transform:translate(-50%,-50%)';
+    document.body.appendChild(dg.g);
+  }
+  if (dg.g) { dg.g.style.left = e.clientX + 'px'; dg.g.style.top = e.clientY + 'px'; }
+});
+document.addEventListener('pointerup', e => {
+  if (!dg) return;
+  let d = dg; dg = null;
+  if (d.dr != null) { if (d.g) { d.g.remove(); dr(d.dr); } return; }
+  if (!d.g) {
+    let t = R[d.i], n = Date.now();
+    if (t && isJ(t) && LT.i == d.i && n - LT.t < 350) { t.fl = !t.fl; LT = { i: -1, t: 0 }; sel = null; return render(); }
+    LT = { i: d.i, t: n }; return sl(d.i);
+  }
+  d.g.remove();
+  let el = document.elementFromPoint(e.clientX, e.clientY);
+  if (!el) return;
+  let s = el.closest('.s[data-i]'), c = el.closest('[data-p]'), z = el.closest('#dz');
+  if (d.gp) { if (s) mvGrp(d.gp, +s.dataset.i); return; }
+  if (s) { let j = +s.dataset.i; if (j != d.i) ins(d.i, j); sel = null; render(); }
+  else if (c) { if (!mine()) return; let p = +c.dataset.p, q = +c.dataset.q; if (!tk(p, q, d.i)) { sel = d.i; pk(p, q); } }
+  else if (el.closest('[data-ci]')) tkc(el.closest('[data-ci]'), d.i);
+  else if (z) { sel = d.i; at(); }
+});
+
+const CH = { log: [], un: 0, open: 0 };
+(function () {
+  let d = document.createElement('div'); d.id = 'chat';
+  d.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;padding:0 4px 4px"><b>Mesajlar</b><button onclick="chClose()" style="margin:0;padding:2px 10px">×</button></div><div id="chl"></div><div style="display:flex;gap:4px;padding-top:4px"><input id="chi" maxlength="200" placeholder="Mesaj yaz" style="flex:1;min-width:0;padding:6px;border-radius:6px;border:0"><button onclick="chPost()" style="margin:0">Gönder</button></div>';
+  document.body.appendChild(d);
+  d.querySelector('#chi').addEventListener('keydown', e => { if (e.key == 'Enter') chPost(); });
+})();
+function chOpen() { CH.open = 1; CH.un = 0; $('chat').style.display = 'flex'; chDraw(); render(); }
+function chClose() { CH.open = 0; $('chat').style.display = 'none'; render(); }
+function chDraw() { let l = $('chl'); l.textContent = ''; CH.log.slice(-40).forEach(m => { let d = document.createElement('div'); d.textContent = m.f + ': ' + m.t; l.appendChild(d); }); l.scrollTop = 1e9; }
+function chPost() { let i = $('chi'), t = i.value.trim().slice(0, 200); if (!t) return; i.value = ''; sendNet({ type: 'chat', t }); }
+function chRecv(m) { CH.log.push({ f: String(m.f).slice(0, 20), t: String(m.t).slice(0, 200) }); if (CH.open) chDraw(); else { CH.un++; render(); } }
+
+function pt2() {
+  if (!V) return;
+  let L = V.log, hs = Object.keys(V.mk || {}).map(Number), O = [0, 2, 1, 3];
+  let h = '<table><tr><th>El' + O.map(s => '<th>' + V.names[s]).join('') + '</tr>';
+  hs.forEach((e, i) => {
+    let b = i + 1 < hs.length ? V.mk[hs[i + 1]] : L.length, v = [0, 0, 0, 0];
+    L.slice(V.mk[e], b).forEach(l => v[l.s || 0] += l.v);
+    h += '<tr><td>' + e + O.map(s => '<td>' + (v[s] || '')).join('') + '</tr>';
+  });
+  h += '<tr><td><b>Takım</b><td colspan="2"><b>' + tot(0) + '</b><td colspan="2"><b>' + tot(1) + '</b></tr></table><p>Kapatmak için dokun</p>';
+  $('tbo').innerHTML = h; $('tbo').style.display = 'block';
+}
+function fs() {
+  try {
+    let e = document.documentElement;
+    (e.requestFullscreen ? e.requestFullscreen() : Promise.reject())
+      .then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape'))
+      .catch(() => {});
+  } catch (x) {}
+}
+</script></body></html>
